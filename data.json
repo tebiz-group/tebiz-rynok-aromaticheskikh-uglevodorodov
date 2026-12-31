@@ -1,10 +1,29 @@
 {
   "publisher": "Tebiz Group",
   "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
   "repo": "tebiz-rynok-aromaticheskikh-uglevodorodov",
+  "slug": "tebiz-rynok-aromaticheskikh-uglevodorodov",
   "hub": "Органических продуктов",
   "title": "Анализ рынка ароматических углеводородов в России",
   "url": "https://tebiz.ru/mi/rynok-aromaticheskikh-uglevodorodov-v-rossii",
-  "version": "2026.1",
-  "generated_at": "2026-12-28T15:54:54+00:00"
+  "description": "",
+  "version": "2026.2",
+  "generated_at": "2026-12-31T09:00:05+00:00",
+  "market": {
+    "growth_tag": "Растущий",
+    "import_trend": true,
+    "forecast_tag": "Умеренно позитивный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": []
+  }
 }
